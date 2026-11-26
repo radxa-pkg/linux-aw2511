@@ -28,7 +28,7 @@ index a96d9d2d8dd8..aa55bb91cda6 100644
 +dtb-$(CONFIG_ARCH_SUNXI) += sun60i-a733-cubie-a7a.dtb
 +dtb-$(CONFIG_ARCH_SUNXI) += sun60i-a733-cubie-a7s.dtb
 +dtb-$(CONFIG_ARCH_SUNXI) += sun60i-a733-cubie-a7z.dtb
-+dtb-$(CONFIG_ARCH_SUNXI) += sun60i-a733-cm-a7-rpi-cm5-io.dtb
++dtb-$(CONFIG_ARCH_SUNXI) += sun60i-a733-cm-a73-rpi-cm5-io.dtb
 -- 
 2.47.1
 
